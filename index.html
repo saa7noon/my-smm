@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My S.M.M — My Social Media Manager</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #000000;
+      --card: rgba(24, 26, 34, 0.72);
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f7f8fb;
+      --muted: #a8aebc;
+      --accent: #0a84ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at 20% 10%, rgba(10, 132, 255, 0.22), transparent 45%),
+                  radial-gradient(circle at 80% 90%, rgba(94, 92, 230, 0.20), transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      line-height: 1.65;
+    }
+    .card {
+      max-width: 680px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 36px;
+      backdrop-filter: blur(28px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
+    ul { padding-left: 20px; color: var(--muted); margin: 0 0 28px; }
+    li { margin-bottom: 8px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    a.btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    a.btn.primary {
+      background: var(--accent);
+      border-color: transparent;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>My S.M.M</h1>
+    <p class="sub">My Social Media Manager — Publish original-quality short videos across YouTube Shorts, Instagram Reels, Facebook Reels, and TikTok using official OAuth 2.0 APIs.</p>
+    <ul>
+      <li>Uploads raw video files in original 1080p / 4K quality with zero re-compression.</li>
+      <li>Uses official Developer APIs exclusively (Google YouTube Data API v3, Meta Graph API, TikTok Content Posting API v2).</li>
+      <li>All credentials and OAuth tokens are stored locally on the user's own device.</li>
+    </ul>
+    <div class="links">
+      <a class="btn primary" href="./privacy.html">Privacy Policy</a>
+      <a class="btn" href="./terms.html">Terms of Service</a>
+    </div>
+  </main>
+</body>
+</html>
